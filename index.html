@@ -1,0 +1,1641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sam Wishman — Communication, Media &amp; Creative Work</title>
+  <meta
+    name="description"
+    content="Portfolio of Samuel (Sam) Wishman — UNL student from Hampton, Nebraska working across communication, media production, data visualization, public service, and creative projects."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --bg: #faf8f4;
+      --bg-elevated: #ffffff;
+      --bg-tinted: #f2eee6;
+      --ink: #17191a;
+      --ink-muted: #4f555d;
+      --ink-subtle: #717882;
+      --border: #e3ddd2;
+      --border-strong: #cec5b5;
+      --accent: #9b2226;
+      --accent-soft: #f7ebeb;
+      --navy: #1d3557;
+      --navy-soft: #edf2f7;
+      --sage: #3a5a40;
+      --sage-soft: #eef3ef;
+      --radius: 12px;
+      --max-w: 1080px;
+      --font-serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.65;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250, 248, 244, 0.92);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      min-height: 68px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    .brand-name {
+      font-family: var(--font-serif);
+      font-size: 1.65rem;
+      letter-spacing: -0.01em;
+      line-height: 1;
+    }
+
+    .brand-tag {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-subtle);
+      display: none;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+      transition: color 0.15s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .nav-cta {
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: var(--ink);
+      color: #fff !important;
+      font-size: 0.85rem !important;
+    }
+
+    .nav-cta:hover {
+      background: var(--accent);
+      color: #fff !important;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--ink);
+      cursor: pointer;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 68px 0 56px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 0.95fr;
+      gap: 48px;
+      align-items: start;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 16px;
+    }
+
+    .eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.8rem, 5.4vw, 4.35rem);
+      font-weight: 400;
+      line-height: 1.04;
+      letter-spacing: -0.02em;
+      margin: 0 0 20px;
+    }
+
+    .hero h1 em {
+      font-style: italic;
+      color: var(--accent);
+    }
+
+    .hero-lead {
+      font-size: 1.1rem;
+      color: var(--ink-muted);
+      max-width: 58ch;
+      margin: 0 0 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 999px;
+      font-size: 0.93rem;
+      font-weight: 500;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .btn-primary {
+      background: var(--ink);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--ink);
+      border-color: var(--border-strong);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--ink);
+      background: var(--bg-tinted);
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 20px;
+      font-size: 0.87rem;
+      color: var(--ink-subtle);
+    }
+
+    /* Profile / Portrait Card */
+    .profile-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: 0 8px 26px rgba(23, 25, 26, 0.04);
+    }
+
+    .portrait-slot {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      border-radius: 8px;
+      background: #142236;
+      border: 1px solid var(--border);
+      margin-bottom: 20px;
+      overflow: hidden;
+    }
+
+    .portrait-slot img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+
+    .fact-list {
+      display: grid;
+      gap: 12px;
+      margin: 0;
+    }
+
+    .fact-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    .fact-row:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .fact-label {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--ink-subtle);
+      flex-shrink: 0;
+    }
+
+    .fact-value {
+      font-size: 0.9rem;
+      font-weight: 500;
+      text-align: right;
+    }
+
+    /* Sections */
+    section {
+      padding: 64px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+    }
+
+    .section-header {
+      display: grid;
+      grid-template-columns: 210px 1fr;
+      gap: 32px;
+      align-items: baseline;
+      margin-bottom: 34px;
+    }
+
+    .section-index {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--accent);
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 3.4vw, 2.7rem);
+      font-weight: 400;
+      line-height: 1.1;
+      margin: 0;
+    }
+
+    .section-subtitle {
+      margin: 10px 0 0;
+      color: var(--ink-muted);
+      max-width: 62ch;
+    }
+
+    /* Story / About */
+    .story-layout {
+      display: grid;
+      grid-template-columns: 1.35fr 0.9fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .story-prose {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 30px;
+      display: grid;
+      gap: 16px;
+    }
+
+    .story-prose p {
+      margin: 0;
+      color: var(--ink-muted);
+      font-size: 0.99rem;
+    }
+
+    .story-prose strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .story-aside {
+      display: grid;
+      gap: 16px;
+    }
+
+    .value-box {
+      background: var(--bg-tinted);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+    }
+
+    .value-box.navy {
+      background: var(--navy-soft);
+      border-color: #d6e0ec;
+    }
+
+    .value-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--navy);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .value-box h3 {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      font-weight: 400;
+      line-height: 1.15;
+      margin: 0 0 8px;
+    }
+
+    .value-box p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+    }
+
+    /* Projects & Portfolio Showcase */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .filter-btn {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--ink);
+      color: var(--ink);
+    }
+
+    .filter-btn.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #fff;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .project-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .project-card.hidden {
+      display: none;
+    }
+
+    .project-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .project-cat {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+    }
+
+    .project-status {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--bg-tinted);
+      color: var(--ink-subtle);
+    }
+
+    .project-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.6rem;
+      font-weight: 400;
+      line-height: 1.15;
+      margin: 0 0 10px;
+    }
+
+    .project-card p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--ink-muted);
+    }
+
+    .project-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 14px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .tag {
+      font-size: 0.76rem;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--bg-tinted);
+      color: var(--ink-muted);
+      font-weight: 500;
+    }
+
+    .project-placeholder-link {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--navy);
+    }
+
+    /* Skills */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .skill-group {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+    }
+
+    .skill-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .skill-group h3 {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      font-weight: 400;
+      margin: 0 0 14px;
+      line-height: 1.15;
+    }
+
+    .skill-list {
+      margin: 0;
+      padding-left: 18px;
+      display: grid;
+      gap: 7px;
+      font-size: 0.93rem;
+      color: var(--ink-muted);
+    }
+
+    /* Experience Grouped by Capability */
+    .exp-themes {
+      display: grid;
+      gap: 20px;
+    }
+
+    .theme-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      gap: 28px;
+    }
+
+    .theme-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .theme-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+    }
+
+    .theme-meta h3 {
+      font-family: var(--font-serif);
+      font-size: 1.65rem;
+      font-weight: 400;
+      line-height: 1.15;
+      margin: 0;
+    }
+
+    .theme-places {
+      font-size: 0.87rem;
+      color: var(--ink-subtle);
+      margin: 4px 0 0;
+    }
+
+    .theme-body p {
+      margin: 0 0 14px;
+      font-size: 0.96rem;
+      color: var(--ink-muted);
+    }
+
+    .role-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .role-chip {
+      font-size: 0.82rem;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: var(--bg-tinted);
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .role-chip span {
+      color: var(--ink-subtle);
+      font-weight: 400;
+    }
+
+    /* Education & Direction */
+    .edu-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.9fr;
+      gap: 20px;
+    }
+
+    .edu-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .edu-dates {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .edu-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.7rem;
+      font-weight: 400;
+      line-height: 1.15;
+      margin: 0 0 6px;
+    }
+
+    .edu-degree {
+      color: var(--ink-muted);
+      font-size: 0.95rem;
+      margin: 0 0 12px;
+    }
+
+    .edu-note {
+      color: var(--ink-muted);
+      font-size: 0.92rem;
+      margin: 0;
+    }
+
+    .edu-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    .stat-pill {
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--bg-tinted);
+      font-size: 0.84rem;
+      font-weight: 500;
+    }
+
+    .stat-pill strong {
+      color: var(--navy);
+    }
+
+    /* Contact & References */
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.3fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .contact-card {
+      background: var(--navy);
+      color: #fff;
+      border-radius: var(--radius);
+      padding: 30px;
+    }
+
+    .contact-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.9rem;
+      font-weight: 400;
+      margin: 0 0 10px;
+      line-height: 1.15;
+    }
+
+    .contact-card p {
+      color: rgba(255, 255, 255, 0.82);
+      font-size: 0.94rem;
+      margin: 0 0 22px;
+    }
+
+    .contact-items {
+      display: grid;
+      gap: 14px;
+    }
+
+    .contact-item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .contact-item:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .contact-label {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: rgba(255, 255, 255, 0.65);
+    }
+
+    .contact-value-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .contact-link {
+      font-weight: 500;
+      font-size: 0.95rem;
+      color: #fff;
+      word-break: break-word;
+    }
+
+    .contact-link:hover {
+      text-decoration: underline;
+    }
+
+    .copy-btn {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      color: #fff;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .copy-btn:hover {
+      background: rgba(255, 255, 255, 0.24);
+    }
+
+    .references-panel {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+    }
+
+    .references-heading {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .references-heading h3 {
+      font-family: var(--font-serif);
+      font-size: 1.6rem;
+      font-weight: 400;
+      margin: 0;
+    }
+
+    .references-heading span {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--ink-subtle);
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+    }
+
+    .ref-list {
+      display: grid;
+      gap: 14px;
+    }
+
+    .ref-item {
+      padding: 15px 18px;
+      border-radius: 10px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+    }
+
+    .ref-name {
+      font-weight: 600;
+      font-size: 0.97rem;
+      margin: 0 0 2px;
+    }
+
+    .ref-role {
+      font-size: 0.87rem;
+      color: var(--ink-muted);
+      margin: 0 0 6px;
+    }
+
+    .ref-contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      font-size: 0.84rem;
+      color: var(--navy);
+    }
+
+    .ref-contact a:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      padding: 30px 0 44px;
+      border-top: 1px solid var(--border);
+      color: var(--ink-subtle);
+      font-size: 0.86rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    /* Responsive */
+    @media (min-width: 820px) {
+      .brand-tag {
+        display: inline;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid,
+      .section-header,
+      .story-layout,
+      .projects-grid,
+      .skills-grid,
+      .theme-card,
+      .edu-grid,
+      .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 22px;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        background: var(--bg);
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 16px 24px 20px;
+        gap: 14px;
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .hero {
+        padding: 48px 0 42px;
+      }
+
+      section {
+        padding: 48px 0;
+      }
+    }
+
+    @media print {
+      .site-header,
+      .hero-actions,
+      .filter-bar,
+      .copy-btn {
+        display: none !important;
+      }
+
+      body {
+        background: #fff;
+      }
+
+      .hero,
+      section {
+        padding: 20px 0;
+      }
+
+      .project-card.hidden {
+        display: flex !important;
+      }
+
+      .profile-card,
+      .story-prose,
+      .value-box,
+      .project-card,
+      .skill-group,
+      .theme-card,
+      .edu-card,
+      .contact-card,
+      .references-panel {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+
+      .contact-card {
+        background: #fff;
+        color: var(--ink);
+        border: 1px solid var(--border);
+      }
+
+      .contact-card p,
+      .contact-label,
+      .contact-link {
+        color: var(--ink);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-name">Sam Wishman</span>
+        <span class="brand-tag">Hampton &amp; Lincoln, NE</span>
+      </a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        Menu
+      </button>
+
+      <nav aria-label="Primary navigation">
+        <ul id="primary-nav" class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#work">Work &amp; Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact" class="nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Communication · Media Production · Creative Projects
+          </div>
+          <h1 id="hero-title">
+            Hi, I’m Sam—making ideas <em>clear, practical,</em> and worth listening to.
+          </h1>
+          <p class="hero-lead">
+            I’m Samuel (Sam) Wishman, from Hampton, Nebraska, and a student at the University of Nebraska–Lincoln studying journalism and broadcasting. Across campus media, public service, client support, and creative side projects, I’m building a toolkit in communication, audio and visual production, data, and working well with people.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#work">Explore My Projects</a>
+            <a class="btn btn-secondary" href="#contact">Get in Touch</a>
+          </div>
+          <div class="hero-meta">
+            <span>From Hampton, NE</span>
+            <span>UNL · Class of Dec 2027</span>
+            <span>Open to communications, media &amp; creative roles</span>
+          </div>
+        </div>
+
+        <aside class="profile-card" aria-label="Introduction card">
+          <div class="portrait-slot">
+            <img src="assets/headshot.jpg" alt="Headshot of Sam Wishman" />
+          </div>
+
+          <dl class="fact-list">
+            <div class="fact-row">
+              <dt class="fact-label">Name</dt>
+              <dd class="fact-value">Samuel “Sam” Wishman</dd>
+            </div>
+            <div class="fact-row">
+              <dt class="fact-label">Hometown</dt>
+              <dd class="fact-value">Hampton, Nebraska</dd>
+            </div>
+            <div class="fact-row">
+              <dt class="fact-label">Studying</dt>
+              <dd class="fact-value">Journalism &amp; Broadcasting · UNL</dd>
+            </div>
+            <div class="fact-row">
+              <dt class="fact-label">Next Step</dt>
+              <dd class="fact-value">B.J. Dec 2027 · Seminary Long-Term</dd>
+            </div>
+            <div class="fact-row">
+              <dt class="fact-label">Interests</dt>
+              <dd class="fact-value">Media, PR, Audio, Data &amp; Ministry</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Me / Story -->
+    <section id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">01 / Who I Am</span>
+          <div>
+            <h2 id="about-title" class="section-title">Beyond a single job title</h2>
+            <p class="section-subtitle">
+              A look at how I think, what I care about, and where my degree and work experience connect.
+            </p>
+          </div>
+        </div>
+
+        <div class="story-layout">
+          <div class="story-prose">
+            <p>
+              I grew up in Hampton, Nebraska, and came to Lincoln to study journalism at UNL with an emphasis in journalism and broadcasting. Along the way, I realized my favorite part of the field isn’t sticking to one traditional newsroom track—it’s <strong>taking complex or overlooked information and making it clear, engaging, and useful for real people</strong>.
+            </p>
+            <p>
+              I like trying new things and learning by doing. Outside of class, that has looked like producing podcasts and balancing audio in Adobe Audition, building data visualizations in R, creating social content, writing a children’s play about King Solomon, and researching video game concepts.
+            </p>
+            <p>
+              My jobs have been just as varied—from a local newspaper and a U.S. Senate office to a bank call center, 529 college savings client support, property management, a dog-training business, and nearly three years in a restaurant. Those roles taught me how to listen carefully, stay calm when people need help, and follow through on details.
+            </p>
+          </div>
+
+          <div class="story-aside">
+            <div class="value-box navy">
+              <span class="value-kicker">Faith &amp; Direction</span>
+              <h3>Grounded in service</h3>
+              <p>
+                My Christian faith shapes how I treat people, handle responsibility, and think about leadership. I’m active in Alpha Omega Campus Ministry at UNL and plan to attend seminary after completing my undergraduate degree.
+              </p>
+            </div>
+
+            <div class="value-box">
+              <span class="value-kicker">What I’m Looking For</span>
+              <h3>Meaningful communication work</h3>
+              <p>
+                I’m interested in opportunities across communications, media production, public relations, digital content, and creative projects where strong writing, audio/visual skills, and people skills matter.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects & Portfolio Showcase -->
+    <section id="work" aria-labelledby="work-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">02 / Selected Work &amp; Projects</span>
+          <div>
+            <h2 id="work-title" class="section-title">Projects &amp; creative work</h2>
+            <p class="section-subtitle">
+              Coursework, campus media, and independent projects I’ve worked on. Links and media samples will be added here as I publish and organize files.
+            </p>
+          </div>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="audio">Audio &amp; Media</button>
+          <button type="button" class="filter-btn" data-filter="writing">Writing &amp; Data</button>
+          <button type="button" class="filter-btn" data-filter="creative">Creative Projects</button>
+        </div>
+
+        <!--
+          HOW TO ADD A NEW PROJECT:
+          Copy any <article class="project-card"> block below, update data-category
+          ("audio", "writing", or "creative"), fill in the title/description/tags,
+          and replace the placeholder span with an <a href="..."> link to your file or article.
+        -->
+        <div class="projects-grid">
+          <article class="project-card" data-category="audio">
+            <div>
+              <div class="project-top">
+                <span class="project-cat">Audio &amp; Media</span>
+                <span class="project-status">Sample slot</span>
+              </div>
+              <h3>Podcast Development &amp; Production</h3>
+              <p>
+                End-to-end podcast project work covering recording, audio editing in Adobe Audition, balancing music and voice levels, and shaping the show’s branding.
+              </p>
+            </div>
+            <div class="project-footer">
+              <div class="tag-row">
+                <span class="tag">Adobe Audition</span>
+                <span class="tag">Audio Mixing</span>
+                <span class="tag">Branding</span>
+              </div>
+              <span class="project-placeholder-link">[Add audio link]</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="writing">
+            <div>
+              <div class="project-top">
+                <span class="project-cat">Writing &amp; Data</span>
+                <span class="project-status">Sample slot</span>
+              </div>
+              <h3>Data Journalism &amp; Visual Findings</h3>
+              <p>
+                Projects combining research and analysis with visual storytelling—using R programming and ggplot2 to explore datasets and present findings clearly for readers.
+              </p>
+            </div>
+            <div class="project-footer">
+              <div class="tag-row">
+                <span class="tag">R</span>
+                <span class="tag">ggplot2</span>
+                <span class="tag">Data Visualization</span>
+              </div>
+              <span class="project-placeholder-link">[Add chart / story link]</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="writing">
+            <div>
+              <div class="project-top">
+                <span class="project-cat">Writing &amp; Media</span>
+                <span class="project-status">Sample slot</span>
+              </div>
+              <h3>News Reporting &amp; Campus Media</h3>
+              <p>
+                Reporting, interviewing, AP Style news writing, and broadcast work across the Daily Nebraskan, a summer internship at the Aurora News-Register, Nebraska News Service, and KRNU Student Radio.
+              </p>
+            </div>
+            <div class="project-footer">
+              <div class="tag-row">
+                <span class="tag">AP Style</span>
+                <span class="tag">Interviewing</span>
+                <span class="tag">Broadcasting</span>
+              </div>
+              <span class="project-placeholder-link">[Add clip / article links]</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="audio">
+            <div>
+              <div class="project-top">
+                <span class="project-cat">Visual &amp; Social</span>
+                <span class="project-status">Sample slot</span>
+              </div>
+              <h3>Photography &amp; Social Content</h3>
+              <p>
+                Photography and visual communication projects alongside Instagram and social media content creation, radio promotions, and video/audio editing from Visual Communications 130–134.
+              </p>
+            </div>
+            <div class="project-footer">
+              <div class="tag-row">
+                <span class="tag">Photography</span>
+                <span class="tag">Instagram</span>
+                <span class="tag">Video &amp; Audio</span>
+              </div>
+              <span class="project-placeholder-link">[Add gallery / media link]</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="creative">
+            <div>
+              <div class="project-top">
+                <span class="project-cat">Creative Writing</span>
+                <span class="project-status">Independent Project</span>
+              </div>
+              <h3>Children’s Play: Life of King Solomon</h3>
+              <p>
+                An original creative writing and theatrical project developing a stage play for children centered on the life and story of King Solomon.
+              </p>
+            </div>
+            <div class="project-footer">
+              <div class="tag-row">
+                <span class="tag">Playwriting</span>
+                <span class="tag">Story Structure</span>
+                <span class="tag">Theater</span>
+              </div>
+              <span class="project-placeholder-link">[Add script excerpt]</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="creative">
+            <div>
+              <div class="project-top">
+                <span class="project-cat">Academic &amp; Concept</span>
+                <span class="project-status">Academic Project</span>
+              </div>
+              <h3>Video Game Concept &amp; Research</h3>
+              <p>
+                Concept development and background research for academic coursework—exploring worldbuilding, player-facing ideas, and structured project documentation.
+              </p>
+            </div>
+            <div class="project-footer">
+              <div class="tag-row">
+                <span class="tag">Concept Design</span>
+                <span class="tag">Research</span>
+                <span class="tag">Creative Dev</span>
+              </div>
+              <span class="project-placeholder-link">[Add project brief]</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">03 / Capabilities</span>
+          <div>
+            <h2 id="skills-title" class="section-title">Skills &amp; tools I work with</h2>
+            <p class="section-subtitle">
+              Areas where I have practical experience from coursework, internships, student media, and side projects—and continue to grow.
+            </p>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group">
+            <span class="skill-kicker">01</span>
+            <h3>Writing &amp; Communication</h3>
+            <ul class="skill-list">
+              <li>Journalism and news writing</li>
+              <li>Interviewing and information gathering</li>
+              <li>AP Style</li>
+              <li>Research and fact-checking</li>
+              <li>Public relations and strategic communication</li>
+              <li>Writing for different audiences</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <span class="skill-kicker">02</span>
+            <h3>Media &amp; Production</h3>
+            <ul class="skill-list">
+              <li>Audio recording and editing (Adobe Audition)</li>
+              <li>Podcast production</li>
+              <li>Photography</li>
+              <li>Radio promotions</li>
+              <li>Social media content</li>
+              <li>Digital storytelling</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <span class="skill-kicker">03</span>
+            <h3>Digital &amp; Technical</h3>
+            <ul class="skill-list">
+              <li>Data visualization</li>
+              <li>R programming and ggplot2</li>
+              <li>Communicating data findings visually</li>
+              <li>Microsoft Office and Google Workspace</li>
+              <li>Creative content development</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Grouped by Transferable Strengths -->
+    <section id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">04 / Experience</span>
+          <div>
+            <h2 id="experience-title" class="section-title">What my past roles taught me</h2>
+            <p class="section-subtitle">
+              Rather than just a chronological resume, here is how my jobs and internships fit together for employers and collaborators.
+            </p>
+          </div>
+        </div>
+
+        <div class="exp-themes">
+          <article class="theme-card">
+            <div class="theme-meta">
+              <span class="theme-kicker">Public &amp; Media</span>
+              <h3>Communication, Reporting &amp; Outreach</h3>
+              <p class="theme-places">Newsrooms, Radio &amp; U.S. Senate Office</p>
+            </div>
+            <div class="theme-body">
+              <p>
+                Working across local and campus journalism alongside Senator Pete Ricketts’ Lincoln office taught me how to gather accurate information quickly, listen well to people with different perspectives, represent an organization professionally, and communicate clearly under deadlines.
+              </p>
+              <div class="role-chips">
+                <span class="role-chip">Senator Pete Ricketts Office <span>· Intern (Jan–May 2026)</span></span>
+                <span class="role-chip">Aurora News-Register <span>· Summer Intern</span></span>
+                <span class="role-chip">Daily Nebraskan <span>· Reporting</span></span>
+                <span class="role-chip">Nebraska News Service</span>
+                <span class="role-chip">KRNU Student Radio</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="theme-card">
+            <div class="theme-meta">
+              <span class="theme-kicker">Client Care</span>
+              <h3>Financial &amp; Customer Communication</h3>
+              <p class="theme-places">Banking &amp; Call Center Operations</p>
+            </div>
+            <div class="theme-body">
+              <p>
+                As a College Savings Representative at Union Bank &amp; Trust and in bank call center work, I assisted investors and financial advisors with 529 accounts, tax regulations, contributions, withdrawals, and rollovers—balancing clear, patient communication with strict account security and problem-solving.
+              </p>
+              <div class="role-chips">
+                <span class="role-chip">Union Bank &amp; Trust <span>· College Savings Rep (Jun–Sep 2026)</span></span>
+                <span class="role-chip">Bank Call Center <span>· Customer Support</span></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="theme-card">
+            <div class="theme-meta">
+              <span class="theme-kicker">Hands-On &amp; Service</span>
+              <h3>Operations, Hospitality &amp; Instruction</h3>
+              <p class="theme-places">Property Management, Restaurant &amp; Training</p>
+            </div>
+            <div class="theme-body">
+              <p>
+                I don’t mind rolling up my sleeves. Managing nine properties and employer-hosted events at Bamesberger Welding (operating equipment from mowers and forklifts to a bobcat and plasma table), working nearly three years at Pueblo Viejo, and handling front-desk interaction and instruction in a dog-training business built reliability, organization, and patience.
+              </p>
+              <div class="role-chips">
+                <span class="role-chip">Bamesberger Welding <span>· Property Manager (2022–2026)</span></span>
+                <span class="role-chip">Pueblo Viejo <span>· ~3 Years Hospitality</span></span>
+                <span class="role-chip">Dog-Training Business <span>· Front Desk &amp; Instruction</span></span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Future Direction -->
+    <section id="education" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">05 / Education &amp; Path</span>
+          <div>
+            <h2 id="education-title" class="section-title">Academic background &amp; what’s next</h2>
+          </div>
+        </div>
+
+        <div class="edu-grid">
+          <article class="edu-card">
+            <div>
+              <div class="edu-dates">Aug 2024 – Expected Dec 2027</div>
+              <h3>University of Nebraska–Lincoln</h3>
+              <p class="edu-degree">Bachelor of Journalism · Journalism &amp; Broadcasting Emphasis</p>
+              <p class="edu-note">
+                Relevant coursework includes Fundamentals of Journalism (writing, audio, and broadcasting) and Visual Communications 130–134 (video and audio editing), alongside Alpha Omega Campus Ministry, KRNU Student Radio, and Nebraska News Service. After graduation, I plan to pursue seminary.
+              </p>
+            </div>
+            <div class="edu-stats">
+              <span class="stat-pill">Current GPA: <strong>3.85</strong></span>
+              <span class="stat-pill">Expected Graduation: <strong>December 2027</strong></span>
+            </div>
+          </article>
+
+          <article class="edu-card">
+            <div>
+              <div class="edu-dates">Graduated May 2024</div>
+              <h3>Hampton Public Schools</h3>
+              <p class="edu-degree">Hampton, Nebraska</p>
+              <p class="edu-note">
+                Growing up in a small Nebraska community shaped my work ethic, appreciation for relationships, and interest in practical, everyday storytelling.
+              </p>
+            </div>
+            <div class="edu-stats">
+              <span class="stat-pill">Final CGPA: <strong>4.00</strong></span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & References -->
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">06 / Connect</span>
+          <div>
+            <h2 id="contact-title" class="section-title">Let’s start a conversation</h2>
+            <p class="section-subtitle">
+              I’m always glad to connect with employers, internship coordinators, ministry leaders, and creative collaborators.
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-card">
+            <h3>Get in touch</h3>
+            <p>Reach out anytime by email or phone—I’d be glad to talk about upcoming roles, internships, or projects.</p>
+            <div class="contact-items">
+              <div class="contact-item">
+                <span class="contact-label">Email</span>
+                <div class="contact-value-row">
+                  <a class="contact-link" href="mailto:samuelwishman6@gmail.com">
+                    samuelwishman6@gmail.com
+                  </a>
+                  <button
+                    type="button"
+                    class="copy-btn"
+                    data-copy="samuelwishman6@gmail.com"
+                  >
+                    Copy
+                  </button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">Phone</span>
+                <div class="contact-value-row">
+                  <a class="contact-link" href="tel:+14026041927">402-604-1927</a>
+                  <button
+                    type="button"
+                    class="copy-btn"
+                    data-copy="402-604-1927"
+                  >
+                    Copy
+                  </button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">Based In</span>
+                <div class="contact-value-row">
+                  <span class="contact-link">Lincoln, NE (From Hampton, NE)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="references-panel">
+            <div class="references-heading">
+              <h3>References</h3>
+              <span>Professional &amp; Ministry</span>
+            </div>
+
+            <div class="ref-list">
+              <div class="ref-item">
+                <p class="ref-name">Lana Weber</p>
+                <p class="ref-role">State Coordinator, Senator Pete Ricketts’ Office – Lincoln</p>
+                <div class="ref-contact">
+                  <a href="tel:+14024761400">(402) 476-1400</a>
+                  <a href="mailto:Lana_Weber@ricketts.senate.gov">Lana_Weber@ricketts.senate.gov</a>
+                </div>
+              </div>
+
+              <div class="ref-item">
+                <p class="ref-name">Danielle Bamesberger</p>
+                <p class="ref-role">Owner, Bamesberger Welding</p>
+                <div class="ref-contact">
+                  <a href="tel:+14026041240">(402) 604-1240</a>
+                  <a href="mailto:bbw@hamilton.net">bbw@hamilton.net</a>
+                </div>
+              </div>
+
+              <div class="ref-item">
+                <p class="ref-name">Aaron Nicholson</p>
+                <p class="ref-role">Pastor, Indian Hills Community Church</p>
+                <div class="ref-contact">
+                  <a href="tel:+14024834541">(402) 483-4541</a>
+                  <a href="mailto:aaron.nicholson@ihcc.org">aaron.nicholson@ihcc.org</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>&copy; <span id="year">2026</span> Sam Wishman · Hampton &amp; Lincoln, Nebraska</span>
+      <span>University of Nebraska–Lincoln</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const yearEl = document.getElementById("year");
+      if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
+      }
+
+      // Mobile nav toggle
+      const toggle = document.querySelector(".menu-toggle");
+      const nav = document.getElementById("primary-nav");
+      if (toggle && nav) {
+        toggle.addEventListener("click", function () {
+          const isOpen = nav.classList.toggle("open");
+          toggle.setAttribute("aria-expanded", String(isOpen));
+        });
+
+        nav.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            nav.classList.remove("open");
+            toggle.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+
+      // Project category filters
+      const filterBtns = document.querySelectorAll(".filter-btn");
+      const projectCards = document.querySelectorAll(".project-card");
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const filter = btn.getAttribute("data-filter");
+          filterBtns.forEach(function (b) {
+            b.classList.remove("active");
+          });
+          btn.classList.add("active");
+
+          projectCards.forEach(function (card) {
+            const cat = card.getAttribute("data-category");
+            if (filter === "all" || cat === filter) {
+              card.classList.remove("hidden");
+            } else {
+              card.classList.add("hidden");
+            }
+          });
+        });
+      });
+
+      // Copy contact details
+      document.querySelectorAll(".copy-btn").forEach(function (btn) {
+        btn.addEventListener("click", async function () {
+          const text = btn.getAttribute("data-copy");
+          if (!text || !navigator.clipboard) return;
+          try {
+            await navigator.clipboard.writeText(text);
+            const original = btn.textContent;
+            btn.textContent = "Copied";
+            setTimeout(function () {
+              btn.textContent = original;
+            }, 1600);
+          } catch (err) {
+            // Clipboard permission declined; fail quietly
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
